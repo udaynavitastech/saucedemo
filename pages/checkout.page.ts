@@ -34,7 +34,7 @@ export class Checkout {
         this.buttonFinish = "Finish"
         this.titleCheckoutComplete = "Checkout: Complete!"
         this.titleYourInformation = "Checkout: Your Information"
-        this.headingTextThankYou = "Thank you for your order!"
+        this.headingTextThankYou = "Thank you for your order, Have a good day !!"
     }
 
     @step("Navigate to checkout")
