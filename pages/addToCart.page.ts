@@ -10,7 +10,7 @@ export class AddToCartPage {
 
     constructor(page: Page) {
         this.page = page
-        this.buttonAddToCart = "Add to cart"
+        this.buttonAddToCart = "Add to basket"
         this.locatorItem = this.page.locator("[data-test='inventory-item']")
         this.locatorItemName = this.page.locator("[data-test='inventory-item-name']")
     }
