@@ -38,7 +38,7 @@ export class AddToCartPage {
         return itemsList
     }
 
-    @step("Expect items are added to cart")
+    @step("Expect items are added to cart successfully")
     public async expectItemsAreAddedToCart(items: string[]) {
         for (let i = 0; i < items.length; i++) {
             const item = this.locatorItemName.filter({ hasText: items[i] })
