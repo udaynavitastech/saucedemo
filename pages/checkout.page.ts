@@ -26,7 +26,7 @@ export class Checkout {
         this.page = page
         this.buttonCheckoutLocator = this.page.getByRole("button", { name: "Checkout" })
         this.formHelper = new FormHelper(page)
-        this.headingText = "Your Basket"
+        this.headingText = "Your cart"
         this.buttonContinue = "Continue"
         this.titleOverview = "Checkout: Overview"
 

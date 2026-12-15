@@ -28,7 +28,7 @@ export class LoginPage {
         this.alertHelper = new AlertHelper(page)
     }
 
-    @step("Navigate to login")
+    @step("Navigate to login page")
     public async navigateToLogin() {
         await this.page.goto(URL_ROUTES.LOGIN, { waitUntil: "domcontentloaded" });
     }
