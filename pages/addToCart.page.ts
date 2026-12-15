@@ -15,7 +15,7 @@ export class AddToCartPage {
         this.locatorItemName = this.page.locator("[data-test='inventory-item-name']")
     }
 
-    @step("Navigate to cart")
+    @step("Navigation to cart")
     public async navigateToCart() {
         await this.page.goto(URL_ROUTES.CART)
     }
