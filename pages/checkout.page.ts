@@ -32,7 +32,7 @@ export class Checkout {
 
         this.buttonCheckout = "Checkout"
         this.buttonFinish = "Finish"
-        this.titleCheckoutComplete = "Checkout: Complete!"
+        this.titleCheckoutComplete = "Checkout: Completed!"
         this.titleYourInformation = "Checkout: Your Information"
         this.headingTextThankYou = "Thank you for your order !!"
     }
